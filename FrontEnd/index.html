@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProductList</title>
+    <style>
+        body {
+            background-color: rgba(167, 169, 167, 0.9);
+        }
+
+        .product-card {
+            border: 1px solid gray;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+            background-color: rgb(242, 246, 250);
+        }
+
+        .image-container {
+            width: 80%;
+        }
+
+        #image {
+            max-width: 100%;
+            aspect-ratio: 1/1;
+            object-fit: contain;
+        }
+
+        h2 {
+            font-size: large;
+        }
+
+        h3,
+        p {
+            font-size: small;
+
+        }
+    </style>
+</head>
+
+<body onload="fetchProducts()">
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;padding:50px;gap:20px" id="productContainer">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
