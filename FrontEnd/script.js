@@ -1,7 +1,7 @@
 let productContainer = document.getElementById('productContainer');
 
 async function fetchProducts() {
-    let response = await fetch('https://fakestoreapi.com/products');
+    let response = await fetch('http://localhost:4000/products');
     let products = await response.json();
     console.log(products);
     displayProducts(products);
